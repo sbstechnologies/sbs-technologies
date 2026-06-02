@@ -19,3 +19,8 @@ h5,
 h6 {
   font-family: var(--font-jakarta), sans-serif;
 }
+
+::selection {
+  background: #d4af37;
+  color: #000;
+}
